@@ -76,7 +76,7 @@ func (c Client) SendTransactionUpdate(tranx PreviousTransaction, method string) 
 	action := UpdateHeldTransactionRequest{
 		UpdateHeldTransaction: UpdateHeldTransaction{
 			MerchantAuthentication: c.GetAuthentication(),
-			RefID: tranx.RefId,
+			RefID:                  tranx.RefId,
 			HeldTransactionRequest: HeldTransactionRequest{
 				Action:     method,
 				RefTransID: tranx.RefId,
